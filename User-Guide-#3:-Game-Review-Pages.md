@@ -1,4 +1,5 @@
 _NOTE: All of the 4 Game Pages function the same. Therefore, they have been given the same User Guide page._
+
 The very first element you can interact with after loading a game review page is the **Back Button**. This varies in style between operating systems, but the gyst is that once you are done reading a particular review, you can click/tap it to return to the Home Page.
 
 Next is the **Buy On Steam** button. This button is customized on each game review page to, upon being clicked/tapped, bring you to that particular game's store page on Steam. Past this you will find the Pros and Cons of that particular game.
